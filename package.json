@@ -1,0 +1,55 @@
+{
+  "name": "pp-ai-api",
+  "displayName": "Python Project Creator API Master",
+  "description": "A extension which creates basic files for a python project",
+  "icon": "assets/icon.png",
+  "version": "0.0.12",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "engines": {
+    "vscode": "^1.46.0"
+  },
+  "activationEvents": [
+    "onCommand:pp-ai-api.createPythonProject"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "pp-ai-api.createPythonProject",
+        "title": "Create Python Project"
+      }
+    ]
+  },
+  "bugs": {
+    "url": "https://github.com/estevam5s/pp-ai-api/issues"
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "preview": true,
+  "categories": [
+    "Data Science",
+    "Education",
+    "Machine Learning",
+    "Programming Languages"
+  ],
+  "homepage": "https://github.com/estevam5s/pp-ai-api#readme",
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/pp-ai-api.git"
+  },
+  "publisher": "EstevamSouza"
+}
